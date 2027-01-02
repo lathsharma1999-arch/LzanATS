@@ -5,4 +5,4 @@ Custom firmware for ATS Mini V4B (ESP32-S3 + Si4732).
 Get the `.bin` files from the [Releases page](https://github.com/lathsharma1999-arch/LzanATS/releases), under **Assets**.
 
 ## User Guide
-The V2.0.4 user guide will be upload later .
+The V2.0.4 user guide uploaded .
